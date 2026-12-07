@@ -1,0 +1,48 @@
+cmake:
+  application:
+    configuration-dir: '/home/ethanh/cod/tesselate'
+    source-dir: '/home/ethanh/cod/tesselate'
+  board:
+    name: 'rpi_pico2'
+    path:
+     - '/home/ethanh/zephyrproject/zephyr/boards/raspberrypi/rpi_pico2'
+    qualifiers: 'rp2350a/m33_0'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/ethanh/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/ethanh/zephyrproject/zephyr/boards/raspberrypi/rpi_pico2/rpi_pico2_rp2350a_m33_0.dts'
+    include-dirs:
+     - '/home/ethanh/zephyrproject/zephyr/include'
+     - '/home/ethanh/zephyrproject/zephyr/include/zephyr'
+     - '/home/ethanh/zephyrproject/zephyr/dts/common'
+     - '/home/ethanh/zephyrproject/zephyr/dts/vendor'
+     - '/home/ethanh/zephyrproject/zephyr/dts/tricore'
+     - '/home/ethanh/zephyrproject/zephyr/dts/rx'
+     - '/home/ethanh/zephyrproject/zephyr/dts/x86'
+     - '/home/ethanh/zephyrproject/zephyr/dts/xtensa'
+     - '/home/ethanh/zephyrproject/zephyr/dts/sparc'
+     - '/home/ethanh/zephyrproject/zephyr/dts/riscv'
+     - '/home/ethanh/zephyrproject/zephyr/dts/posix'
+     - '/home/ethanh/zephyrproject/zephyr/dts/arm64'
+     - '/home/ethanh/zephyrproject/zephyr/dts/arm'
+     - '/home/ethanh/zephyrproject/zephyr/dts/arc'
+     - '/home/ethanh/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/ethanh/zephyrproject/zephyr/boards/raspberrypi/rpi_pico2/rpi_pico2_rp2350a_m33_0_defconfig'
+     - '/home/ethanh/cod/tesselate/prj.conf'
+    user-files:
+     - '/home/ethanh/cod/tesselate/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/ethanh/zephyr-sdk'
+  zephyr:
+    version: '4.5.99'
+    zephyr-base: '/home/ethanh/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/ethanh/zephyrproject/.venv/bin/west build -p auto -b rpi_pico2/rp2350a/m33 -d build .'
+  topdir: '/home/ethanh/zephyrproject'
+  version: '1.5.0'
